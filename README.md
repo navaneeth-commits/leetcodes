@@ -184,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0680-valid-palindrome-ii](https://github.com/navaneeth-commits/leetcodes/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0881-boats-to-save-people](https://github.com/navaneeth-commits/leetcodes/tree/main/0881-boats-to-save-people/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/navaneeth-commits/leetcodes/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/navaneeth-commits/leetcodes/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -252,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/navaneeth-commits/leetcodes/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/navaneeth-commits/leetcodes/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/navaneeth-commits/leetcodes/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/navaneeth-commits/leetcodes/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
